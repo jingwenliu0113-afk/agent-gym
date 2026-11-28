@@ -395,7 +395,6 @@ uv run python -m experiments.study3_report --agent haiku --sweep-run runs/study3
   「已知限制」；eval 的 comment 稽核有 1 則疑似評分寬鬆（本機、成功的 episode），依登記不改變評分（decision 036「實作紀錄」）。
 - Study 2 與 Study 3 判定的附條件（agent_error、max_turns、題型集中、區間方法）見上面「結論的分類」與
   [decision 038](docs/decisions/038-readme-caveats-and-compare-note-correction.md)。
-- 其他已知限制見 [NEXT.md](NEXT.md)。
 
 ## 授權
 

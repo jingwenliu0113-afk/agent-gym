@@ -16,3 +16,5 @@
 - 為什麼
 - 放棄的替代方案
 - 對實驗的影響
+
+部分 decision 引用的 commit 編號是 2026-11-29 倉庫整理之前的編號，對應的新 commit 見 [`docs/history-map.md`](../history-map.md)。
